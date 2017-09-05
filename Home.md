@@ -1,0 +1,26 @@
+## Sobre
+
+## Repositório
+Este repositório é destinado apenas ao Front-End da aplicação. Para mais informações visite nossa [Wiki Oficial](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki).
+
+## Equipe de Gerenciamento
+
+| Membros | E-mail | Github |
+| :-----: | :----: | :----: |
+| Álax de Carvalho Alves | alaxallves@gmail.com | [alaxalves](https://github.com/alaxalves) |
+| Lucas de Araujo Martins | lucas465@hotmail.com | [MartinsLucas](https://github.com/MartinsLucas) |
+| Matheus de Sousa Bernardo | matheussbernardo@gmail.com | [matheussbernardo](https://github.com/matheussbernardo) |
+| Matheus Richard Torres Gomes de Melo | matheusrichardt@gmail.com | [MatheusRich](https://github.com/MatheusRich) |
+| Thalisson Barreto de Melo Silva | talissonmelo@hotmail.com | [ThalissonMelo](https://github.com/ThalissonMelo) |
+
+## Equipe de Desenvolvimento
+
+| Membros | E-mail | Github |
+| :-----: | :----: | :----: |
+|Adrianne Alves da Silva | moranguinhodri@gmail.com | [drianne](https://github.com/drianne) |
+|Daniel Ashton Oda | danieloda35@gmail.com | [danieloda](https://github.com/danieloda) |
+|Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com | [leossb36](https://github.com/leossb36) |
+|Mateus de Oliveira Barbosa | maaaaateeeeeus@gmail.com | [MateusO97](https://github.com/MateusO97)|
+|Matheus Roberto Alves da Silva | matheus456456@gmail.com | [Matheus456](https://github.com/Matheus456) |
+|Pedro Kelvin de Castro M Batista | pedrokelvin2006@gmail.com | [pedrokelvin](https://github.com/pedrokelvin) |
+|Vinícius de Castro Cantuária | cantuariavc@gmail.com | [cantuariavc](https://github.com/cantuariavc) |
