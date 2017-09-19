@@ -1,4 +1,7 @@
 ## Sobre
+![Falko](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/logo-complete.png)
+
+<p align="justify"> A plataforma Falko foi idealizada com o foco em satisfazer a necessidade dos gestores de projetos ágeis de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada. A aplicação tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise e tomada de decisão do gestor.
 
 ## Repositório
 Este repositório é destinado apenas ao Front-End da aplicação. Para mais informações visite nossa [Wiki Oficial](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki).
