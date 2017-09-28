@@ -1,35 +1,37 @@
 # Falko
 ![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/log-text.png)
 ***
-# Release 01
 
-* [Folha de Estilo]()
-* [Política de Trabalho]()
+# Equipe
+* [[Folha de Estilo]]
+* [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
+
+# Release 01
 
 ### Gerenciamento do Projeto
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Termo-de-Abertura-do-Projeto)
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Projeto)
-* [Plano de Gerenciamento do Escopo]()
+* [Plano de Gerenciamento do Escopo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Escopo)
   * [EAP - Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Estrutura-Anal%C3%ADtica-do-Projeto-(EAP))
-* [Plano de Gerenciamento do Cronograma]()
+* [Plano de Gerenciamento de Requisitos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-dos-Requisitos)
+  * [Matriz de Rastreabilidade de Requisitos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Matriz-de-Rastreabilidade-de-Requisitos)
+* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Tempo)
   * [Cronograma do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Cronograma)
-* [Plano de Gerenciamento das Partes Interessadas]()
-* [Plano de Gerenciamento de Comunicação]()
-  * <a href="">Matriz de Comunicação</a>
-* [Plano de Gerenciamento das Aquisições]()
-  * [Registro das Aquisições]()
-* [Plano de Gerenciamento dos Requisitos]()
-* [Plano de Iteração]()
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+  * [Ata de Reuniões](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Ata-de-Reuni%C3%B5es)
+* [Plano de Gerenciamento das Aquisições](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-das-Aquisi%C3%A7%C3%B5es)
+  * [Registro das Aquisições](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-das-Aquisi%C3%A7%C3%B5es)
 * [Plano de Gerenciamento de Recursos Humanos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
-  * [Planejamento de Treinamentos do Projeto]()
+  * [Planejamento de Treinamentos do Projeto](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Treinamentos-do-Projeto)
 * [Plano de Gerenciamento dos Riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Riscos)
   * [Registro de riscos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-dos-Riscos)
-* [Plano de Gerenciamento de Configuração de Software]()
-* [Plano de Gerenciamento da Qualidade]()
-  * [Relatório de Métricas]()
-* [Plano de Gerenciamento dos Custos]()
-  * [Registro de Custos]()
-  * [Relatório de Desempenho das Iterações]()
+* [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
+* [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-da-Qualidade)
+  * [[Relatório de Métricas]]
+* [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos)
+  * [[Registro de Custos]]()
+  * [[Relatório de Desempenho das Iterações]]()
 
 ## Artefatos de Desenvolvimento
 
@@ -40,10 +42,10 @@
  * [Diagrama de Classes](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Diagrama-de-classes)
  * [Protótipos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
 * [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
-* [Relatório de Teste]()
+* [Relatório de Teste](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Relat%C3%B3rio-de-Casos-de-Teste)
 
 ## Encerramento
 
-* [_Postmortem_]()
-* [_Release Notes_]()
-* [Apresentação]()
+* [[_Postmortem_]]()
+* [[_Release Notes_]]()
+* [[Apresentação]]()
