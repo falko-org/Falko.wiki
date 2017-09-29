@@ -49,5 +49,5 @@
 ## Encerramento
 
 * [Postmortem](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Postmortem)
-* [[Release Notes]]
+* [Release Notes](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/releases)
 * [[Apresentação]]
