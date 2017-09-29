@@ -32,8 +32,8 @@
 * [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 * [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-da-Qualidade)
 * [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos)
-  * [[Registro de Custos]]
-  * [[Relatório de Desempenho das Iterações]]
+  * [Registro de Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-de-Custos)
+  * [Relatório de Desempenho das Iterações](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Relat%C3%B3rio-de-Desempenho-das-itera%C3%A7%C3%B5es)
 
 ## Artefatos de Desenvolvimento
 
@@ -48,6 +48,6 @@
 
 ## Encerramento
 
-* [[Postmortem]]
-* [[_Release Notes_]]()
-* [[Apresentação]]()
+* [Postmortem](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Postmortem)
+* [[_Release Notes_]]
+* [[Apresentação]]
