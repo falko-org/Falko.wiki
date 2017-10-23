@@ -2,11 +2,30 @@
 ![Cronograma Versão 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/log-text.png)
 ***
 
+## [Acesse a **prévia** da aplicação]()
 ----------------------------------------------------------------------------------------------------------------
 
 # Equipe
 * [Folha de Estilo](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Folha-de-Estilo)
+* [Esquema de Cores](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Esquema-de-Cores-Falko)
 * [Como Usar o Docker](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Como-Usar-o-Docker)
+
+# Release 02
+* <b>[Product Backlog](https://docs.google.com/spreadsheets/d/1IT8gE3Op9Y-WcnAqs9WSQBBKurb687iUQyJg-dYlw2o/edit#gid=737357737)</b>
+* <b>[Quadro Kanban](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki#boards?repos=99947708)</b>
+* <b>[Priorização das Histórias](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Prioriza%C3%A7%C3%A3o-das-Hist%C3%B3rias-de-Usu%C3%A1rio)</b>
+
+## Sprint 0
+* [Planejamento]()
+* [Resultados]()
+
+## Sprint 1
+* [Planejamento](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Planejamento)
+* [Resultados](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Sprint-1-Resultados)
+
+## Sprint 2
+* [Planejamento]()
+* [Resultados]()
 
 # Release 01
 
@@ -31,8 +50,8 @@
 * [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 * [Plano de Gerenciamento da Qualidade](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-da-Qualidade)
 * [Plano de Gerenciamento dos Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Plano-de-Gerenciamento-de-Custos)
-  * [Registro de Custos](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Registro-de-Custos)
-  * [Relatório de Desempenho das Iterações](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Relat%C3%B3rio-de-Desempenho-das-itera%C3%A7%C3%B5es)
+  * [[Registro de Custos]]
+  * [[Relatório de Desempenho das Iterações]]
 
 ## Artefatos de Desenvolvimento
 
@@ -48,5 +67,5 @@
 ## Encerramento
 
 * [Postmortem](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki/Postmortem)
-* [Release Notes](https://github.com/fga-gpp-mds/Falko-2017.2-FrontEnd/releases)
+* [Release Notes](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/releases/tagv0.1)
 * [Apresentação](https://docs.google.com/presentation/d/1588qXuRl0IlIgz-DMYmiDPaRfFpQ74FpzOZ6FZizgP4/edit?usp=sharing)
