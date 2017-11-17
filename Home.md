@@ -1,10 +1,10 @@
 ## Sobre
 ![Falko](https://raw.githubusercontent.com/wiki/fga-gpp-mds/Falko-2017.2-BackEnd/images/logo-complete.png)
 
-<p align="justify"> A plataforma Falko foi idealizada com o foco em satisfazer a necessidade dos gestores de projetos ágeis de realizar o acompanhamento da produtividade das equipes e projetos gerenciados de maneira mais simplificada. A aplicação tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise e tomada de decisão do gestor.
+<p align="justify"> A plataforma Falko foi idealizada com o foco em satisfazer a necessidade dos gestores de projetos ágeis de realizar o acompanhamento da produtividade das equipes e projetos gerenciados, de maneira mais simplificada. A aplicação tem como objetivo apresentar as métricas estabelecidas, por meio dos dados coletados no GitHub, como informações relevantes e relatórios compactos. Assim, ela irá centralizar toda a informação necessária para a análise e tomada de decisão do gestor.
 
 ### Tecnologias Utilizadas
-O projeto utiliza-se dos frameworks Ruby on Rails API (BackEnd) e Vue.js (FrontEnd). 
+O projeto utiliza os frameworks Ruby on Rails API (BackEnd) e Vue.js (FrontEnd). 
 
 
 <div align="center" >
@@ -13,7 +13,7 @@ O projeto utiliza-se dos frameworks Ruby on Rails API (BackEnd) e Vue.js (FrontE
 </div>
 
 ## Repositório
-Este repositório é destinado apenas ao Front-End da aplicação. Para mais informações visite nossa [Wiki Oficial](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki).
+Este repositório é destinado apenas ao Front-End da aplicação. Para mais informações, visite nossa [Wiki Oficial](https://github.com/fga-gpp-mds/Falko-2017.2-BackEnd/wiki).
 
 ## Equipe de Gerenciamento
 
@@ -29,7 +29,7 @@ Este repositório é destinado apenas ao Front-End da aplicação. Para mais inf
 
 | Membros | E-mail | Github |
 | :-----: | :----: | :----: |
-|Adrianne Alves da Silva | moranguinhodri@gmail.com | [drianne](https://github.com/drianne) |
+|Adrianne Alves da Silva | adrianne.asengs@gmail.com | [drianne](https://github.com/drianne) |
 |Daniel Ashton Oda | danieloda35@gmail.com | [danieloda](https://github.com/danieloda) |
 |Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com | [leossb36](https://github.com/leossb36) |
 |Mateus de Oliveira Barbosa | maaaaateeeeeus@gmail.com | [MateusO97](https://github.com/MateusO97)|
